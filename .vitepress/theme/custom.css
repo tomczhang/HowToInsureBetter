@@ -114,6 +114,11 @@
   white-space: nowrap;
 }
 
+/* Keep every cell in the homepage overview table on a single crisp line */
+.vp-doc h2[id^="三、全险种速查总览"] + table td {
+  white-space: nowrap;
+}
+
 @media (max-width: 768px) {
   .vp-doc table {
     display: block;

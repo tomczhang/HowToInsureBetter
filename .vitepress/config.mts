@@ -17,8 +17,8 @@ export default defineConfig({
       { text: '总纲首页', link: '/' },
       { text: '什么是保险', link: '/guides/00-what-is-insurance' },
       { text: '国家/个人兜底必备', link: '/guides/01-national-medical' },
-      { text: '商业险必需品', link: '/guides/04-million-medical' },
-      { text: '进阶与投资', link: '/guides/06-term-life' },
+      { text: '商业险必需品', link: '/guides/05-million-medical' },
+      { text: '进阶与投资', link: '/guides/07-term-life' },
     ],
     sidebar: [
       {
@@ -34,28 +34,28 @@ export default defineConfig({
           { text: '01 国家医保', link: '/guides/01-national-medical' },
           { text: '02 地方惠民保', link: '/guides/02-huiminbao' },
           { text: '03 家庭应急备用金', link: '/guides/03-emergency-fund' },
-          { text: '10 公司内部商业险（团险）', link: '/guides/10-company-insurance' },
+          { text: '04 公司内部商业险（团险）', link: '/guides/04-company-insurance' },
         ],
       },
       {
         text: '商业险必需品（P1）',
         items: [
-          { text: '04 百万医疗险', link: '/guides/04-million-medical' },
-          { text: '05 综合意外险', link: '/guides/05-accident' },
+          { text: '05 百万医疗险', link: '/guides/05-million-medical' },
+          { text: '06 综合意外险', link: '/guides/06-accident' },
         ],
       },
       {
         text: '商业险奢侈品（P2 / P3）',
         items: [
-          { text: '06 定期寿险', link: '/guides/06-term-life' },
-          { text: '07 重疾险', link: '/guides/07-critical-illness' },
+          { text: '07 定期寿险', link: '/guides/07-term-life' },
+          { text: '08 重疾险', link: '/guides/08-critical-illness' },
         ],
       },
       {
         text: '长期低风险投资与税务安排（P4）',
         items: [
-          { text: '08 分红储蓄险', link: '/guides/08-dividend-savings' },
-          { text: '09 香港保险', link: '/guides/09-hk-insurance' },
+          { text: '09 分红储蓄险', link: '/guides/09-dividend-savings' },
+          { text: '10 香港保险', link: '/guides/10-hk-insurance' },
           { text: '11 税优健康险', link: '/guides/11-tax-advantaged-insurance' },
           { text: '12 个人养老金', link: '/guides/12-personal-pension' },
         ],
