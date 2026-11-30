@@ -51,20 +51,18 @@
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
-/* Refined callout-style blockquote across all guides */
+/* Keep normal blockquotes light and airy instead of heavy gray slabs */
 .vp-doc blockquote {
-  margin: 12px 0 20px;
-  padding: 14px 18px;
-  border-left: 3.5px solid var(--vp-c-brand-1);
-  border-radius: 0 8px 8px 0;
-  background-color: var(--vp-c-bg-soft);
-  color: var(--vp-c-text-1);
+  margin: 12px 0 18px;
+  padding: 4px 16px;
+  border-left: 3px solid var(--vp-c-divider);
+  background: transparent;
+  color: var(--vp-c-text-2);
 }
 
 .vp-doc blockquote > p {
   font-size: 14.5px;
   line-height: 1.75;
-  color: var(--vp-c-text-1);
 }
 
 /* Clean myth-vs-fact cards under section 6 */
@@ -76,8 +74,16 @@
 }
 
 .vp-doc h3 + blockquote {
-  margin-top: 8px;
-  border-left-color: var(--vp-c-green-2, #10b981);
+  margin: 8px 0 20px;
+  padding: 12px 16px;
+  border-left: 3.5px solid var(--vp-c-green-2, #10b981);
+  border-radius: 0 8px 8px 0;
+  background-color: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc h3 + blockquote > p {
+  color: var(--vp-c-text-1);
 }
 
 /* Keep tables spacious and prevent awkward wraps on short labels/links */
