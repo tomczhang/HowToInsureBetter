@@ -60,4 +60,4 @@
 
 ## 许可
 
-本项目基于 [LICENSE](https://github.com/tomczhang/HowToInsureBetter/blob/main/LICENSE) 开源分享，仅供个人学习与风险配置参考，不构成具体保险产品推荐或投保建议。
+本项目基于 [CC BY 4.0](https://github.com/tomczhang/HowToInsureBetter/blob/main/LICENSE) 开源分享，仅供个人学习与风险配置参考，不构成具体保险产品推荐或投保建议。

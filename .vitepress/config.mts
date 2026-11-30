@@ -100,7 +100,7 @@ export default defineConfig({
     darkModeSwitchLabel: '外观',
     footer: {
       message: '主业程序员的纯经验分享 · 不卖保险、不推具体产品',
-      copyright: 'HowToInsureBetter · MIT License',
+      copyright: 'HowToInsureBetter · CC BY 4.0',
     },
   },
 })
