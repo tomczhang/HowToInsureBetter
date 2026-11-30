@@ -119,6 +119,13 @@
   white-space: nowrap;
 }
 
+/* Prevent double divider lines if an <hr> immediately precedes an <h2> */
+.vp-doc hr + h2 {
+  border-top: none;
+  margin-top: 24px;
+  padding-top: 0;
+}
+
 @media (max-width: 768px) {
   .vp-doc table {
     display: block;
