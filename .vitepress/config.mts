@@ -52,10 +52,11 @@ export default defineConfig({
         ],
       },
       {
-        text: '长期低风险投资（P4）',
+        text: '长期低风险投资与税务安排（P4）',
         items: [
           { text: '08 分红储蓄险', link: '/guides/08-dividend-savings' },
           { text: '09 香港保险', link: '/guides/09-hk-insurance' },
+          { text: '11 税优险与个人养老金', link: '/guides/11-tax-advantaged' },
         ],
       },
     ],
