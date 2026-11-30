@@ -6,6 +6,15 @@
   vertical-align: middle;
 }
 
+/* Crisp chart/diagram framing inside docs */
+.vp-doc p > img:not([src*="img.shields.io"]) {
+  display: block;
+  margin: 16px auto;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-divider);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
 /* Refined callout-style blockquote across all guides */
 .vp-doc blockquote {
   margin: 12px 0 20px;
