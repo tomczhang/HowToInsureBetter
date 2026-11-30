@@ -56,7 +56,8 @@ export default defineConfig({
         items: [
           { text: '08 分红储蓄险', link: '/guides/08-dividend-savings' },
           { text: '09 香港保险', link: '/guides/09-hk-insurance' },
-          { text: '11 税优险与个人养老金', link: '/guides/11-tax-advantaged' },
+          { text: '11 税优健康险', link: '/guides/11-tax-advantaged-insurance' },
+          { text: '12 个人养老金', link: '/guides/12-personal-pension' },
         ],
       },
     ],
