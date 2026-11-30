@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: '高性价比保险指南',
-  description: '把保险当对冲期权买：不卖保险、不推具体产品，只给筛选优先级、成本锚点、避坑清单与带原文引证的 AI 审合同 Prompt',
+  description: '用最少的保费、时间和试错成本，换回极端时刻最靠谱的家庭兜底——不卖保险、不推具体产品，只给配置优先级、成本锚点、避坑清单与 AI 审合同 Prompt',
   base: '/HowToInsureBetter/',
   cleanUrls: true,
   lastUpdated: true,
