@@ -1,3 +1,39 @@
+:root {
+  --vp-layout-max-width: 1680px;
+  --vp-sidebar-width: 248px;
+}
+
+/* Widen main reading column and trim excessive horizontal padding */
+@media (min-width: 960px) {
+  .VPDoc {
+    padding: 36px 16px 0 !important;
+  }
+
+  .VPDoc .content {
+    padding: 0 16px 128px !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .VPDoc .aside {
+    max-width: 216px !important;
+    padding-left: 20px !important;
+  }
+
+  .VPDoc .aside-container,
+  .VPDoc .aside-curtain {
+    width: 196px !important;
+  }
+}
+
+.VPDoc.has-aside .content-container {
+  max-width: 980px !important;
+}
+
+.VPDoc:not(.has-aside) .content-container {
+  max-width: 1080px !important;
+}
+
 /* Align shields.io badges neatly in a horizontal row just like GitHub */
 .vp-doc p > img[src*="img.shields.io"] {
   display: inline-block;
@@ -44,10 +80,22 @@
   border-left-color: var(--vp-c-green-2, #10b981);
 }
 
-/* Keep tables readable without squeezing short tags */
+/* Keep tables spacious and prevent awkward wraps on short labels/links */
 .vp-doc table {
   display: table;
   width: 100%;
+}
+
+.vp-doc th,
+.vp-doc td {
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.vp-doc th,
+.vp-doc td:first-child,
+.vp-doc td:last-child a {
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {
