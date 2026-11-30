@@ -85,7 +85,7 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/tomczhang/HowToInsureBetter' },
     ],
     outline: {
-      level: [2, 3],
+      level: 2,
       label: '本页目录',
     },
     docFooter: {
