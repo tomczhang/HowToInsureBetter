@@ -1,6 +1,6 @@
 # 高性价比保险指南
 
-> 在线阅读版：[https://baoxian.tomcattravel.com](https://baoxian.tomcattravel.com)（也可以把本仓库直接扔给你的 AI，配合你的体检报告与合同条款使用）。
+> 在线阅读版：[baoxian.tomcattravel.com](https://baoxian.tomcattravel.com) · GitHub Pages 镜像：[tomczhang.github.io/HowToInsureBetter](https://tomczhang.github.io/HowToInsureBetter/)（也可以把本仓库直接扔给你的 AI，配合你的体检报告与合同条款使用）。
 >
 > **核心立场**：主业是程序员，不卖保险、不推具体产品名字，只给经得起核验的**筛选优先级、成本锚点、避坑清单**与**带强制原文引证规则的 AI 审合同 Prompt**。
 
@@ -60,4 +60,4 @@
 
 ## 许可
 
-本项目基于 [LICENSE](./LICENSE) 开源分享，仅供个人学习与风险配置参考，不构成具体保险产品推荐或投保建议。
+本项目基于 [LICENSE](https://github.com/tomczhang/HowToInsureBetter/blob/main/LICENSE) 开源分享，仅供个人学习与风险配置参考，不构成具体保险产品推荐或投保建议。
