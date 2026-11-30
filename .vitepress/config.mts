@@ -15,7 +15,7 @@ export default defineConfig({
     siteTitle: '高性价比保险指南',
     nav: [
       { text: '总纲首页', link: '/' },
-      { text: '地基与加餐', link: '/guides/01-national-medical' },
+      { text: '国家/个人兜底必备', link: '/guides/01-national-medical' },
       { text: '商业险必需品', link: '/guides/04-million-medical' },
       { text: '进阶与投资', link: '/guides/06-term-life' },
     ],
@@ -27,7 +27,7 @@ export default defineConfig({
         ],
       },
       {
-        text: '地基与在职加餐（P0 / P0.5）',
+        text: '国家/个人兜底必备（P0 / P0.5）',
         items: [
           { text: '01 国家医保', link: '/guides/01-national-medical' },
           { text: '02 地方惠民保', link: '/guides/02-huiminbao' },
