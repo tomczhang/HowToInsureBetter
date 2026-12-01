@@ -26,6 +26,7 @@ export default defineConfig({
         items: [
           { text: '配置总纲与速查总表', link: '/' },
           { text: '00 什么是保险（必读导论）', link: '/guides/00-what-is-insurance' },
+          { text: '保险去哪买与经纪人指南', link: '/guides/buying-channels' },
         ],
       },
       {
