@@ -1,4 +1,4 @@
-# 保险去哪买：渠道利弊与经纪人使用指南
+# 保险购买渠道与优缺
 
 ![核心原则](https://img.shields.io/badge/核心原则-同款产品全渠道同价-2563eb?style=flat-square)
 ![经纪人定位](https://img.shields.io/badge/经纪人定位-信息与核保工具人-089691?style=flat-square)

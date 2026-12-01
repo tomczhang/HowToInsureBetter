@@ -15,7 +15,7 @@ export default defineConfig({
     siteTitle: '高性价比保险指南',
     nav: [
       { text: '总纲首页', link: '/' },
-      { text: '什么是保险', link: '/guides/00-what-is-insurance' },
+      { text: '保险购买渠道与优缺', link: '/guides/buying-channels' },
       { text: '国家/个人兜底必备', link: '/guides/01-national-medical' },
       { text: '商业险必需品', link: '/guides/05-million-medical' },
       { text: '进阶与投资', link: '/guides/07-term-life' },
@@ -25,8 +25,7 @@ export default defineConfig({
         text: '总览',
         items: [
           { text: '配置总纲与速查总表', link: '/' },
-          { text: '00 什么是保险（必读导论）', link: '/guides/00-what-is-insurance' },
-          { text: '保险去哪买与经纪人指南', link: '/guides/buying-channels' },
+          { text: '保险购买渠道与优缺', link: '/guides/buying-channels' },
         ],
       },
       {
