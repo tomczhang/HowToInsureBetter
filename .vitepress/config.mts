@@ -15,19 +15,16 @@ export default defineConfig({
     siteTitle: '高性价比保险指南',
     nav: [
       { text: '总纲首页', link: '/' },
-      { text: '选品实操', link: '/guides/how-to-pick' },
-      { text: '保险购买渠道与优缺', link: '/guides/buying-channels' },
-      { text: '国家/个人兜底必备', link: '/guides/01-national-medical' },
+      { text: '兜底必备', link: '/guides/01-national-medical' },
       { text: '商业险必需品', link: '/guides/05-million-medical' },
       { text: '进阶与投资', link: '/guides/07-term-life' },
+      { text: '实操', link: '/guides/buying-channels' },
     ],
     sidebar: [
       {
         text: '总览',
         items: [
           { text: '配置总纲与速查总表', link: '/' },
-          { text: '怎么挑出具体那一款（实操）', link: '/guides/how-to-pick' },
-          { text: '保险购买渠道与优缺', link: '/guides/buying-channels' },
         ],
       },
       {
@@ -54,12 +51,19 @@ export default defineConfig({
         ],
       },
       {
-        text: '长期低风险投资与税务安排（P4）',
+        text: '长期低风险投资与税务（P4）',
         items: [
           { text: '09 分红储蓄险', link: '/guides/09-dividend-savings' },
           { text: '10 香港保险', link: '/guides/10-hk-insurance' },
           { text: '11 税优健康险', link: '/guides/11-tax-advantaged-insurance' },
           { text: '12 个人养老金', link: '/guides/12-personal-pension' },
+        ],
+      },
+      {
+        text: '实操',
+        items: [
+          { text: '保险购买渠道与优缺', link: '/guides/buying-channels' },
+          { text: '手把手实操演示', link: '/guides/how-to-pick' },
         ],
       },
     ],

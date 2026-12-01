@@ -13,6 +13,7 @@
 @media (min-width: 960px) {
   .VPSidebar {
     padding-right: 20px !important;
+    padding-bottom: 24px !important;
   }
 
   .VPDoc {
@@ -22,6 +23,48 @@
   .VPDoc .content {
     padding: 0 16px 128px !important;
   }
+}
+
+/* Compact sidebar vertical rhythm so all groups fit cleanly in one screen */
+.VPSidebar .group {
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+}
+
+.VPSidebar .group:first-child {
+  padding-top: 2px !important;
+}
+
+.VPSidebar .VPSidebarItem.level-0 {
+  padding-bottom: 2px !important;
+}
+
+.VPSidebar .VPSidebarItem.level-0 > .item > .text {
+  padding: 2px 0 !important;
+  line-height: 20px !important;
+  font-size: 13px !important;
+}
+
+.VPSidebar .VPSidebarItem.level-1 .link {
+  padding: 2px 0 !important;
+}
+
+.VPSidebar .VPSidebarItem.level-1 .text {
+  padding: 1px 0 !important;
+  line-height: 20px !important;
+  font-size: 13px !important;
+}
+
+/* Green star markers for the two practical guides */
+.VPSidebar .VPSidebarItem.level-1 a[href*="buying-channels"] .text::before,
+.VPSidebar .VPSidebarItem.level-1 a[href*="how-to-pick"] .text::before {
+  content: '★\FE0E';
+  display: inline-block;
+  margin-right: 5px;
+  color: #10b981;
+  font-size: 12px;
+  line-height: 1;
+  vertical-align: 1px;
 }
 
 @media (min-width: 1280px) {
